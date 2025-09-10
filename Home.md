@@ -1,7 +1,9 @@
-Propuesta del Proyecto – Snake Infinite
+**# Propuesta del Proyecto – Snake Infinite**
+
+
+
 1. Introducción
 1.1 Objetivo
-
 El objetivo de este proyecto es desarrollar una versión personalizada del clásico Snake, denominada Snake Infinite, que combina elementos del Snake clásico con mecánicas de Slither.io.
 Este videojuego será programado en Java 8 update 241 utilizando el framework LibGDX 1.12.1.
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo aplicando los conocimientos adquiridos en la materia para desarrollar un videojuego completo.
