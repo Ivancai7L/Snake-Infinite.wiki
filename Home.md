@@ -2,13 +2,13 @@
 
 
 
-1. Introducción
-1.1 Objetivo
+**1. Introducción**
+**1.1 Objetivo**
 El objetivo de este proyecto es desarrollar una versión personalizada del clásico Snake, denominada Snake Infinite, que combina elementos del Snake clásico con mecánicas de Slither.io.
 Este videojuego será programado en Java 8 update 241 utilizando el framework LibGDX 1.12.1.
 El propósito del proyecto es adquirir habilidades de investigación y aprendizaje autónomo aplicando los conocimientos adquiridos en la materia para desarrollar un videojuego completo.
 
-1.2 Alcance
+**1.2 Alcance**
 
 Alcance deseable:
 
@@ -30,7 +30,7 @@ Un tema visual básico.
 
 Efectos sonoros esenciales.
 
-1.3 Temas a investigar
+**1.3 Temas a investigar**
 
 LibGDX: arquitectura, gráficos 2D, eventos.
 
@@ -40,8 +40,8 @@ Animaciones: gestión de animaciones en personajes y objetos.
 
 Sonido: bancos de música/efectos y su integración en LibGDX.
 
-2. Descripción de la Propuesta
-Concepto y Trama
+**2. Descripción de la Propuesta**
+**Concepto y Trama**
 
 El jugador controla una serpiente que se mueve en un mapa infinito sin bordes, recolectando comida para crecer y evitando colisiones con otras serpientes.
 
@@ -73,14 +73,14 @@ Power-ups de velocidad, invulnerabilidad, reducción de longitud.
 
 Puntuación basada en comida recolectada y tiempo de supervivencia.
 
-3. Multijugador
-Modos Competitivos
+**3. Multijugador**
+**Modos Competitivos**
 
 Versus: gana quien más comida recolecte en un tiempo dado.
 
 Supervivencia: gana quien sobreviva más tiempo sin colisionar.
 
-4. Estado Actual
+**4. Estado Actual**
 
 Configuración inicial del proyecto en LibGDX.
 
